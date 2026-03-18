@@ -1,0 +1,124 @@
+\documentclass[10pt,twocolumn]{article}
+
+% --- Packages ---
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[english]{babel}
+\usepackage{amsmath,amssymb,amsfonts}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{hyperref}
+\usepackage[margin=2cm]{geometry}
+\usepackage{natbib}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{float}
+\usepackage{algorithm}
+\usepackage{algorithmic}
+\usepackage{enumitem}
+\usepackage{authblk}
+
+% --- Hyperref setup ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=blue!60!black,
+    citecolor=blue!60!black,
+    urlcolor=blue!60!black
+}
+
+% --- Title ---
+\title{\textbf{PAPER TITLE HERE}}
+
+\author[1]{Author Name}
+\affil[1]{Institution, City, Country}
+\date{Month Year}
+
+\begin{document}
+
+\twocolumn[
+  \begin{@twocolumnfalse}
+    \maketitle
+    \begin{abstract}
+    \noindent
+    Abstract text goes here. Summarize the problem, approach, key results,
+    and implications in 150--250 words.
+    \end{abstract}
+    \vspace{0.5cm}
+    \textbf{Keywords:} keyword1, keyword2, keyword3
+    \vspace{0.8cm}
+  \end{@twocolumnfalse}
+]
+
+\section{Introduction}
+\label{sec:intro}
+
+Introduce the problem, motivation, and contributions.
+
+\subsection{Contributions}
+\begin{enumerate}[leftmargin=*]
+    \item First contribution.
+    \item Second contribution.
+    \item Third contribution.
+\end{enumerate}
+
+\section{Related Work}
+\label{sec:related}
+
+Discuss prior work and position your contribution.
+
+\section{Methodology}
+\label{sec:method}
+
+Describe your approach.
+
+% --- Example equation ---
+\begin{equation}
+    \text{F1} = \frac{2 \cdot \text{Precision} \cdot \text{Recall}}{\text{Precision} + \text{Recall}}
+    \label{eq:f1}
+\end{equation}
+
+% --- Example table ---
+\begin{table}[H]
+\centering
+\caption{Example results table.}
+\label{tab:results}
+\begin{tabular}{lrrr}
+\toprule
+\textbf{Model} & \textbf{Accuracy} & \textbf{Cost} & \textbf{F1} \\
+\midrule
+Model A & 85.3\% & \$0.05 & 0.87 \\
+Model B & 84.5\% & \$1.30 & 0.86 \\
+Model C & 81.6\% & \$0.10 & 0.83 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+% --- Example figure ---
+% \begin{figure}[H]
+% \centering
+% \includegraphics[width=\columnwidth]{figures/fig1.pdf}
+% \caption{Description of the figure.}
+% \label{fig:example}
+% \end{figure}
+
+\section{Results}
+\label{sec:results}
+
+Present your findings. Reference Table~\ref{tab:results} and Equation~\ref{eq:f1}.
+
+\section{Discussion}
+\label{sec:discussion}
+
+Interpret results, compare with prior work, discuss limitations.
+
+\section{Conclusion}
+\label{sec:conclusion}
+
+Summarize findings and future directions.
+
+\bibliographystyle{plainnat}
+% \bibliography{references}  % Uncomment when you have a .bib file
+
+\end{document}
